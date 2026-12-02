@@ -1,7 +1,7 @@
 # GroveGames.Platform
 
 [![Build Status](https://github.com/grovegs/Platform/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/release.yml)
-[![Tests](https://github.com/grovegs/Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/tests.yml)
+[![Checks](https://github.com/grovegs/Platform/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Platform)](https://www.nuget.org/packages/GroveGames.Platform)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Platform)](https://github.com/grovegs/Platform/releases/latest)
 

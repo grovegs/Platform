@@ -6,20 +6,16 @@ namespace GroveGames.Platform.Unity
     {
         public const string DocumentName = "clock";
 
-        private readonly IDatabase _database;
-
-        private IDocument<ClockSnapshot>? _document;
-
-        private IDocument<ClockSnapshot> Document => _document ??= _database.GetDocument<ClockSnapshot>(DocumentName);
+        private readonly IDocument<ClockSnapshot> _document;
 
         public DatabaseClockStorage(IDatabase database)
         {
-            _database = database;
+            _document = database.GetDocument<ClockSnapshot>(DocumentName);
         }
 
         public bool TryLoad(out ClockAnchor anchor)
         {
-            var snapshot = Document.Value;
+            var snapshot = _document.Value;
 
             if (snapshot.UtcNow == default && snapshot.BootId.Length == 0)
             {
@@ -33,11 +29,11 @@ namespace GroveGames.Platform.Unity
 
         public void Save(ClockAnchor anchor)
         {
-            var snapshot = Document.Value;
+            var snapshot = _document.Value;
             snapshot.UtcNow = anchor.UtcNow;
             snapshot.TimeSinceBoot = anchor.TimeSinceBoot;
             snapshot.BootId = anchor.BootId;
-            Document.Set(snapshot);
+            _document.Set(snapshot);
         }
     }
 }

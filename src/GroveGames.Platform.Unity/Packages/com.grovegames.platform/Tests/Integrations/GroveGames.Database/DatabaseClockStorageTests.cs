@@ -25,6 +25,16 @@ namespace GroveGames.Platform.Unity.Database.Editor.Tests
         }
 
         [Test]
+        public void Constructor_Database_OpensTheDocument()
+        {
+            using var database = new FileDatabase(_directory);
+
+            _ = new DatabaseClockStorage(database);
+
+            Assert.That(database.OpenStoreNames, Does.Contain(DatabaseClockStorage.DocumentName));
+        }
+
+        [Test]
         public void TryLoad_NothingSaved_ReturnsFalse()
         {
             using var database = new FileDatabase(_directory);

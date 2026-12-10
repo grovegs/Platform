@@ -1,7 +1,9 @@
 using System;
+using Unity.Scripting.LifecycleManagement;
 
 namespace GroveGames.Platform.Unity
 {
+    [NoAutoStaticsCleanup]
     public static class UnityEnvironment
     {
         public const EnvironmentType Type =

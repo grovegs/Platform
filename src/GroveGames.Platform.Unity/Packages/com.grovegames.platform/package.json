@@ -3,7 +3,7 @@
   "version": "0.5.1",
   "displayName": "GroveGames.Platform",
   "description": "Application state, display settings, a clock that resists device time changes, and the build environment for .NET and Unity",
-  "unity": "2022.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Platform",
   "changelogUrl": "https://github.com/grovegs/Platform/releases",
   "licensesUrl": "https://github.com/grovegs/Platform/blob/main/LICENSE",
@@ -19,6 +19,6 @@
     "url": "https://github.com/grovegs"
   },
   "dependencies": {
-    "com.unity.inputsystem": "1.20.1"
+    "com.unity.inputsystem": "6.7.0"
   }
 }

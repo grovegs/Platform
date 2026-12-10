@@ -1,7 +1,9 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace GroveGames.Platform.Unity
 {
+    [NoAutoStaticsCleanup]
     public sealed class UnityPlatformSettings : ScriptableObject, IPlatformSettings
     {
         public const string ConfigName = "com.grovegames.platform.settings";

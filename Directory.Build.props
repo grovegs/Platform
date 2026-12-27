@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Application state, display settings, a clock that resists device time changes, and the build environment for .NET and Unity</Description>
-    <PackageTags>platform;application;clock;display;environment;unity</PackageTags>
+    <Description>Application state, display settings, build environment and a clock that resists device time changes, in C# for Unity and .NET.</Description>
+    <PackageTags>cross-platform;mobile;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

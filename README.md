@@ -1,11 +1,11 @@
 # GroveGames.Platform
 
+Application state, display settings, build environment and a clock that resists device time changes, in C# for Unity and .NET.
+
 [![Build Status](https://github.com/grovegs/Platform/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Platform/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Platform)](https://www.nuget.org/packages/GroveGames.Platform)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Platform)](https://github.com/grovegs/Platform/releases/latest)
-
-Application state, display settings, a clock that resists device time changes, and the build environment for .NET and Unity
 
 ## Features
 
@@ -56,20 +56,20 @@ display.Update(deltaTime);
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.Platform` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.Platform` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/Platform.git?path=src/GroveGames.Platform.Unity/Packages/com.grovegames.platform`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/Platform.git?path=src/GroveGames.Platform.Unity/Packages/com.grovegames.platform`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 

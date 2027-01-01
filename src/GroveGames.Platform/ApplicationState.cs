@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Platform;
+namespace GroveGames.Platform;
 
 public enum ApplicationState
 {

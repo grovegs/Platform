@@ -1,4 +1,4 @@
-﻿
+
 namespace GroveGames.Platform.Tests;
 
 public sealed class DisplayTests

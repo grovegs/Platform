@@ -2,7 +2,7 @@
   "name": "com.grovegames.platform",
   "version": "0.6.0",
   "displayName": "GroveGames.Platform",
-  "description": "A clock that ignores changes to the device time, plus app state, display settings and build environment. C# for Unity, with an engine-free .NET core.",
+  "description": "A clock that ignores changes to the device time, plus app state, display settings and build environment. C# for Unity.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Platform",
   "changelogUrl": "https://github.com/grovegs/Platform/releases",

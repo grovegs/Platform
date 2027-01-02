@@ -1,6 +1,6 @@
 # GroveGames.Platform
 
-A clock that ignores changes to the device time, plus app state, display settings and build environment. C# for Unity, with an engine-free .NET core.
+A clock that ignores changes to the device time, plus app state, display settings and build environment. C# for Unity.
 
 [![Build Status](https://github.com/grovegs/Platform/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Platform/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/checks.yml)

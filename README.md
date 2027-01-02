@@ -1,6 +1,6 @@
 # GroveGames.Platform
 
-Application state, display settings, build environment and a clock that resists device time changes, in C# for Unity and .NET.
+A clock that ignores changes to the device time, plus app state, display settings and build environment. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/Platform/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Platform/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Platform/actions/workflows/checks.yml)

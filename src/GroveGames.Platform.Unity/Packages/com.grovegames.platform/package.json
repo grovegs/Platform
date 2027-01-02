@@ -2,7 +2,7 @@
   "name": "com.grovegames.platform",
   "version": "0.6.0",
   "displayName": "GroveGames.Platform",
-  "description": "Application state, display settings, a clock that resists device time changes, and the build environment for .NET and Unity",
+  "description": "Application state, display settings, build environment and a clock that resists device time changes, in C# for Unity and .NET.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Platform",
   "changelogUrl": "https://github.com/grovegs/Platform/releases",
